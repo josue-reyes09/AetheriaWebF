@@ -1,0 +1,32 @@
+/* Complementos del sitio público (se carga después de estilos.css) */
+.error { display: block; min-height: 1.1em; margin-top: 4px; font-size: 0.85rem; color: #d64545; }
+.aviso { margin: 6px 0 0; font-size: 0.9rem; color: var(--texto-suave); }
+
+.pie__admin { color: #c9d6f2; text-decoration: underline; }
+.pie__admin:hover { color: var(--menta); }
+
+/* Horario y costos */
+#informacion .card { border-color: var(--borde); border-radius: var(--radio); box-shadow: var(--sombra); overflow: hidden; }
+#informacion .card-header { color: var(--blanco); background: var(--tinta); }
+#informacion .table thead th { color: var(--blanco); background: var(--cobalto-oscuro); border: 0; }
+#informacion .precio { font-weight: 700; color: var(--cobalto); white-space: nowrap; }
+#informacion .nota { font-size: 0.85rem; color: var(--texto-suave); margin: 10px 0 0; }
+
+/* Cinco enlaces en el menú caben en pantallas pequeñas */
+@media (max-width: 768px) {
+    .menu a { padding: 5px 6px; font-size: 0.82rem; }
+}
+
+/* Widget de geolocalización y clima */
+#clima .clima {
+    display: flex; align-items: center; gap: 24px; padding: 24px;
+    background: var(--blanco); border: 1px solid var(--borde);
+    border-left: 6px solid var(--menta); border-radius: var(--radio); box-shadow: var(--sombra);
+}
+.clima__icono { width: 100px; height: 100px; border-radius: 50%; background: #dfe9ff; }
+.clima__ciudad { margin: 0; font-size: 1.2rem; font-weight: 600; color: var(--cobalto); }
+.clima__temp { margin: 0; font-size: 2.4rem; font-weight: 700; line-height: 1.1; color: var(--tinta); }
+.clima__origen { font-size: 0.85rem; color: var(--texto-suave); }
+@media (max-width: 768px) {
+    #clima .clima { flex-direction: column; text-align: center; }
+}

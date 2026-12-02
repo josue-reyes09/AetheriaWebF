@@ -1,0 +1,25 @@
+/* Estilos del acceso y panel administrativo (complementan Bootstrap) */
+:root {
+    --tinta: #12203a;
+    --cobalto: #2b59c3;
+    --cobalto-oscuro: #1c3f94;
+    --menta: #2fc49a;
+}
+
+body.admin { background: #f4f7fc; }
+
+.navbar-aetheria {
+    background: linear-gradient(135deg, var(--tinta) 0%, var(--cobalto-oscuro) 100%);
+    box-shadow: 0 4px 16px rgba(18, 32, 58, 0.30);
+}
+
+.btn-aetheria {
+    color: #fff;
+    border: 0;
+    background: linear-gradient(135deg, var(--cobalto), var(--cobalto-oscuro));
+}
+.btn-aetheria:hover, .btn-aetheria:focus { color: #fff; filter: brightness(1.12); }
+
+.login-card { max-width: 440px; border: 0; border-radius: 16px; }
+
+.tabla-mensaje { min-width: 240px; max-width: 420px; overflow-wrap: anywhere; }

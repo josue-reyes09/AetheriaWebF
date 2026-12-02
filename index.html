@@ -7,7 +7,10 @@
     <meta name="keywords" content="Aetheria, servicios informáticos, soluciones tecnológicas, microempresas, pequeñas empresas, medianas empresas, innovación tecnológica, soporte técnico, desarrollo de software, consultoría IT">
     <meta name="author" content="Aetheria Team">
     <title>Aetheria</title>
-    <link rel="stylesheet" href="estilos.css">
+    <!-- Bootstrap primero; estilos.css y extras.css después para que sus reglas tengan prioridad -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/extras.css">
 </head>
 <body>
     <div class="pagina">
@@ -21,8 +24,10 @@
                 <nav class="menu" aria-label="Principal">
                     <a href="#inicio">Inicio</a>
                     <a href="#servicios">Servicios</a>
+                    <a href="#informacion">Costos</a>
                     <a href="#nosotros">Nosotros</a>
                     <a href="#contacto">Contacto</a>
+                    <a href="php/login.php" class="pie__admin">Acceso administrativo</a>
                 </nav>
 
                 <div class="reloj" role="timer" aria-label="Hora actual">
@@ -36,6 +41,20 @@
                 <h2>Bienvenidos a Aetheria</h2>
                 <p>En Aetheria, nos dedicamos a ofrecer soluciones informáticas de vanguardia para micro, pequeñas y medianas empresas. Nuestro objetivo es impulsar la innovación tecnológica y brindar soporte técnico confiable.</p>
                 <a class="boton boton--primario" href="#contacto">Solicitar información</a>
+            </section>
+
+            <section id="clima">
+                <h2>Tu ubicación y clima</h2>
+                <div class="clima" aria-live="polite">
+                    <img id="clima-icono" class="clima__icono" alt="" width="100" height="100" hidden>
+                    <div class="clima__datos">
+                        <p class="clima__ciudad" id="clima-ciudad">Detectando ubicación…</p>
+                        <p class="clima__temp" id="clima-temp"></p>
+                        <p id="clima-descripcion"></p>
+                        <p id="clima-humedad"></p>
+B                        <p class="clima__origen" id="clima-origen"></p>
+                    </div>
+                </div>
             </section>
 
             <section id="servicios">
@@ -68,11 +87,50 @@
                 </div>
             </section>
 
+            <section id="informacion">
+                <h2>Horario y costos</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-header fw-semibold">Horario de servicio</div>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between"><span>Lunes a viernes</span><strong>9:00 – 18:00</strong></li>
+                                <li class="list-group-item d-flex justify-content-between"><span>Sábado</span><strong>9:00 – 14:00</strong></li>
+                                <li class="list-group-item d-flex justify-content-between"><span>Domingo</span><strong>Cerrado</strong></li>
+                            </ul>
+ B                       </div>
+                    </div>
+
+                    <div class="col-lg-8">
+                        <div class="card h-100">
+                            <div class="card-header fw-semibold">Costos de nuestros servicios</div>
+                            <div class="table-responsive">
+                                <table class="table table-striped align-middle mb-0">
+                                    <thead>
+                                        <tr><th>Servicio</th><th>Incluye</th><th>Desde</th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Soporte técnico</td><td>Diagnóstico y reparación por visita</td><td class="precio">$450 MXN</td></tr>
+                                        <tr><td>Desarrollo web</td><td>Sitio o aplicación web a la medida</td><td class="precio">$8,500 MXN</td></tr>
+                                        <tr><td>Redes corporativas</td><td>Diseño e instalación de red</td><td class="precio">$3,500 MXN</td></tr>
+                                        <tr><td>Ciberseguridad</td><td>Auditoría y protección de datos</td><td class="precio">$2,800 MXN</td></tr>
+                                        <tr><td>Nube y respaldos</td><td>Respaldos automatizados</td><td class="precio">$600 MXN/mes</td></tr>
+                                        <tr><td>Bases de datos</td><td>Consultoría e implementación</td><td class="precio">$2,500 MXN</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <p class="nota">Precios de referencia; el costo final depende de las necesidades de tu empresa. Solicita una cotización en el formulario.</p>
+                    </div>
+                </div>
+            </section>
+
             <section id="nosotros">
                 <h2>Sobre nosotros</h2>
                 <div class="nosotros__columnas">
                     <article>
-                        <h3>Quiénes somos</h3>
+  B                      <h3>Quiénes somos</h3>
                         <p>Aetheria es un centro integral especializado en la provisión de servicios y soluciones informáticas de vanguardia para micro, pequeñas y medianas empresas. Nuestro equipo de expertos está comprometido con la innovación tecnológica y la excelencia en el servicio.</p>
                     </article>
                     <article>
@@ -83,16 +141,16 @@
             </section>
 
             <section id="contacto">
-                <h2>Formulario</h2>
-                <form class="formulario" id="formulario-contacto" action="#" method="post" novalidate>
+                <h2>Solicitud de asistencia</h2>
+                <form class="formulario" id="formulario-contacto" action="php/procesar.php" method="post" novalidate>
                     <div>
                         <label for="nombre">Nombre:</label>
-                        <input id="nombre" name="nombre" type="text" placeholder="Escribe tu nombre" autocomplete="name" aria-describedby="error-nombre" required>
+   B                     <input id="nombre" name="nombre" type="text" placeholder="Escribe tu nombre" autocomplete="name" aria-describedby="error-nombre" required>
                         <span class="error" id="error-nombre" role="alert"></span>
                     </div>
                     <div>
                         <label for="correo">Correo:</label>
-                        <input id="correo" name="correo" type="email" placeholder="pablo@dominio" autocomplete="email" aria-describedby="error-correo" required>
+                        <input id="correo" name="correo" type="email" placeholder="pablo@dominio.com" autocomplete="email" aria-describedby="error-correo" required>
                         <span class="error" id="error-correo" role="alert"></span>
                     </div>
                     <div>
@@ -102,7 +160,7 @@
                     </div>
                     <div>
                         <label for="servicio">Servicio:</label>
-                        <select id="servicio" name="servicio" aria-describedby="error-servicio info-servicio" required>
+    B                    <select id="servicio" name="servicio" aria-describedby="error-servicio info-servicio" required>
                             <option value="" selected disabled>Selecciona un servicio</option>
                             <option>Soporte técnico</option>
                             <option>Desarrollo web</option>
@@ -133,7 +191,7 @@
     </div>
 
     <dialog id="confirmacion" class="confirmacion" aria-labelledby="confirmacion-titulo">
-        <h2 id="confirmacion-titulo"></h2>
+     B   <h2 id="confirmacion-titulo"></h2>
         <p id="confirmacion-texto"></p>
         <dl id="confirmacion-datos"></dl>
         <div class="confirmacion__acciones" id="acciones-revision">
@@ -142,11 +200,11 @@
         </div>
         <div class="confirmacion__acciones" id="acciones-exito" hidden>
             <button type="button" class="boton boton--primario" id="confirmacion-aceptar">Aceptar</button>
-            <button type="button" class="boton boton--secundario" id="confirmacion-borrar">Eliminar registro</button>
         </div>
     </dialog>
     <div class="barra-estado" id="barra-estado" aria-hidden="true"></div>
 
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/geolocalizacion.js"></script>
 </body>
 </html>
