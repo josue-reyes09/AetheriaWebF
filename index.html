@@ -20,29 +20,28 @@
                     <h1>Servicios Tecnológicos</h1>
                     <p>Soluciones para tu organización</p>
                 </div>
-
+ 
                 <nav class="menu" aria-label="Principal">
                     <a href="#inicio">Inicio</a>
                     <a href="#servicios">Servicios</a>
                     <a href="#informacion">Costos</a>
                     <a href="#nosotros">Nosotros</a>
                     <a href="#contacto">Contacto</a>
-                    <a href="php/login.php" class="pie__admin">Acceso administrativo</a>
                 </nav>
-
+ 
                 <div class="reloj" role="timer" aria-label="Hora actual">
                     <span id="reloj">--:--:-- --</span>
                 </div>
             </div>
         </header>
-
+ 
         <main>
             <section id="inicio" class="hero">
                 <h2>Bienvenidos a Aetheria</h2>
                 <p>En Aetheria, nos dedicamos a ofrecer soluciones informáticas de vanguardia para micro, pequeñas y medianas empresas. Nuestro objetivo es impulsar la innovación tecnológica y brindar soporte técnico confiable.</p>
                 <a class="boton boton--primario" href="#contacto">Solicitar información</a>
             </section>
-
+ 
             <section id="clima">
                 <h2>Tu ubicación y clima</h2>
                 <div class="clima" aria-live="polite">
@@ -52,14 +51,14 @@
                         <p class="clima__temp" id="clima-temp"></p>
                         <p id="clima-descripcion"></p>
                         <p id="clima-humedad"></p>
-B                        <p class="clima__origen" id="clima-origen"></p>
+                        <p class="clima__origen" id="clima-origen"></p>
                     </div>
                 </div>
             </section>
-
+ 
             <section id="servicios">
                 <h2>Servicios</h2>
-
+ 
                 <div class="tarjetas">
                     <article>
                         <h3>Soporte técnico</h3>
@@ -70,7 +69,7 @@ B                        <p class="clima__origen" id="clima-origen"></p>
                         <p>Ofrecemos soluciones completas para el desarrollo y despliegue de aplicaciones web modernas y escalables.</p>
                     </article>
                 </div>
-
+ 
                 <div class="info-adicional">
                     <h3>Información adicional</h3>
                     <p>Diseñamos e implementamos redes corporativas seguras y eficientes para optimizar la comunicación interna.</p>
@@ -86,10 +85,10 @@ B                        <p class="clima__origen" id="clima-origen"></p>
                     </ul>
                 </div>
             </section>
-
+ 
             <section id="informacion">
                 <h2>Horario y costos</h2>
-
+ 
                 <div class="row g-4">
                     <div class="col-lg-4">
                         <div class="card h-100">
@@ -99,9 +98,9 @@ B                        <p class="clima__origen" id="clima-origen"></p>
                                 <li class="list-group-item d-flex justify-content-between"><span>Sábado</span><strong>9:00 – 14:00</strong></li>
                                 <li class="list-group-item d-flex justify-content-between"><span>Domingo</span><strong>Cerrado</strong></li>
                             </ul>
- B                       </div>
+                        </div>
                     </div>
-
+ 
                     <div class="col-lg-8">
                         <div class="card h-100">
                             <div class="card-header fw-semibold">Costos de nuestros servicios</div>
@@ -125,12 +124,12 @@ B                        <p class="clima__origen" id="clima-origen"></p>
                     </div>
                 </div>
             </section>
-
+ 
             <section id="nosotros">
                 <h2>Sobre nosotros</h2>
                 <div class="nosotros__columnas">
                     <article>
-  B                      <h3>Quiénes somos</h3>
+                        <h3>Quiénes somos</h3>
                         <p>Aetheria es un centro integral especializado en la provisión de servicios y soluciones informáticas de vanguardia para micro, pequeñas y medianas empresas. Nuestro equipo de expertos está comprometido con la innovación tecnológica y la excelencia en el servicio.</p>
                     </article>
                     <article>
@@ -139,13 +138,13 @@ B                        <p class="clima__origen" id="clima-origen"></p>
                     </article>
                 </div>
             </section>
-
+ 
             <section id="contacto">
                 <h2>Solicitud de asistencia</h2>
                 <form class="formulario" id="formulario-contacto" action="php/procesar.php" method="post" novalidate>
                     <div>
                         <label for="nombre">Nombre:</label>
-   B                     <input id="nombre" name="nombre" type="text" placeholder="Escribe tu nombre" autocomplete="name" aria-describedby="error-nombre" required>
+                        <input id="nombre" name="nombre" type="text" placeholder="Escribe tu nombre" autocomplete="name" aria-describedby="error-nombre" required>
                         <span class="error" id="error-nombre" role="alert"></span>
                     </div>
                     <div>
@@ -160,7 +159,7 @@ B                        <p class="clima__origen" id="clima-origen"></p>
                     </div>
                     <div>
                         <label for="servicio">Servicio:</label>
-    B                    <select id="servicio" name="servicio" aria-describedby="error-servicio info-servicio" required>
+                        <select id="servicio" name="servicio" aria-describedby="error-servicio info-servicio" required>
                             <option value="" selected disabled>Selecciona un servicio</option>
                             <option>Soporte técnico</option>
                             <option>Desarrollo web</option>
@@ -184,14 +183,15 @@ B                        <p class="clima__origen" id="clima-origen"></p>
                 </form>
             </section>
         </main>
-
+ 
         <footer class="pie">
-            &copy; 2026 Servicios Tecnológicos
+            &copy; 2026 Servicios Tecnológicos ·
+            <a href="php/login.php" class="pie__admin">Acceso administrativo</a>
         </footer>
     </div>
-
+ 
     <dialog id="confirmacion" class="confirmacion" aria-labelledby="confirmacion-titulo">
-     B   <h2 id="confirmacion-titulo"></h2>
+        <h2 id="confirmacion-titulo"></h2>
         <p id="confirmacion-texto"></p>
         <dl id="confirmacion-datos"></dl>
         <div class="confirmacion__acciones" id="acciones-revision">
@@ -203,6 +203,11 @@ B                        <p class="clima__origen" id="clima-origen"></p>
         </div>
     </dialog>
     <div class="barra-estado" id="barra-estado" aria-hidden="true"></div>
+ 
+    <script src="js/script.js"></script>
+    <script src="js/geolocalizacion.js"></script>
+</body>
+</html>
 
     <script src="js/script.js"></script>
     <script src="js/geolocalizacion.js"></script>
