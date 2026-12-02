@@ -102,7 +102,7 @@ function usarRespaldo(motivo) {
 async function consultarClima(lat, lon, origen) {
     mostrarMensaje('Consultando el clima…', origen);
  
-    if (OWM_API_KEY === '1733d52683b8641c4310fbfbec9a471c') {
+    if (OWM_API_KEY === 'PEGA_AQUI_TU_API_KEY') {
         console.warn('Falta configurar OWM_API_KEY en js/geolocalizacion.js; no se consulta el clima.');
         mostrarMensaje('Configura tu API key de OpenWeatherMap para ver el clima.', origen);
         return;
