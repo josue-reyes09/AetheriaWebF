@@ -8,7 +8,7 @@
    ============================================================ */
  
 // 1. Configuración ----------------------------------------------------------
-const OWM_API_KEY = 'PEGA_AQUI_TU_API_KEY';   // https://home.openweathermap.org/api_keys
+const OWM_API_KEY = '1733d52683b8641c4310fbfbec9a471c';   // https://home.openweathermap.org/api_keys
 const OWM_URL = 'https://api.openweathermap.org/data/2.5/weather';
  
 // Coordenadas de respaldo (fallback): Ciudad Juárez
@@ -102,7 +102,7 @@ function usarRespaldo(motivo) {
 async function consultarClima(lat, lon, origen) {
     mostrarMensaje('Consultando el clima…', origen);
  
-    if (OWM_API_KEY === 'PEGA_AQUI_TU_API_KEY') {
+    if (OWM_API_KEY === '1733d52683b8641c4310fbfbec9a471c') {
         console.warn('Falta configurar OWM_API_KEY en js/geolocalizacion.js; no se consulta el clima.');
         mostrarMensaje('Configura tu API key de OpenWeatherMap para ver el clima.', origen);
         return;
